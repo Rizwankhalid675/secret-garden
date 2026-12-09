@@ -1,0 +1,11 @@
+node_modules
+dist
+.vercel
+.netlify
+.claude
+.env
+.env.*
+*.zip
+.tmpsips
+.chprof
+.DS_Store
