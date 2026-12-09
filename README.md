@@ -1,6 +1,7 @@
 # Marissa's Secret Garden
 
-Live: https://meek-empanada-06c0b1.netlify.app (Netlify project "meek-empanada-06c0b1", public, noindex)
+Live: https://rizwankhalid675.github.io/secret-garden/ (GitHub Pages, noindex)
+Older mirror: https://meek-empanada-06c0b1.netlify.app (Netlify, still linked to this repo)
 
 React + TypeScript + Vite + Three.js. Every visual is procedural and every sound is generated with the Web Audio API in the browser. There are no image or audio files and no third-party requests. Her garden, her cat's name and the secrets she finds are stored in localStorage on her device only.
 
@@ -10,7 +11,11 @@ React + TypeScript + Vite + Three.js. Every visual is procedural and every sound
     npm run build      # type-check + production build into dist/
 
 ## Deploy
-Pushing to `main` deploys automatically: the Netlify project is linked to this repo and
+Pushing to `main` deploys to GitHub Pages via `.github/workflows/pages.yml`
+(Settings → Pages → Source: GitHub Actions). The build uses a relative base, so the same
+`dist/` works at `/secret-garden/` and at a domain root.
+
+It also still deploys to Netlify: the Netlify project is linked to this repo and
 builds with `netlify.toml` (`npm ci && npm run build`, publish `dist`, Node 20).
 Noindex / no-referrer headers are set in both `netlify.toml` and `public/_headers`.
 
